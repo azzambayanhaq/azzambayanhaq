@@ -1,48 +1,48 @@
 <div align="center">
 
-# Hi, I'm Azzam 👋
+<h1>Hi, I'm Azzam 👋</h1>
+<h3>Muhammad Azzam Bayaanul Haq</h3>
+<p>Building web and desktop applications at <b>NiceDream Production</b>.</p>
 
-### Software developer in progress · Web & desktop apps
-
-I’m Muhammad Azzam Bayaanul Haq, a developer who started building in 2026. I enjoy turning ideas into practical web and desktop applications, with AI as a tool in the process.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-nicedream.my.id-0f766e?style=for-the-badge&logo=vercel&logoColor=white)](https://nicedream.my.id)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/azzam-bayanhaq)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/azzam_bayanhaq)
+<a href="https://portofolio.nicedream.my.id"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://nicedream.my.id"><img src="https://img.shields.io/badge/NiceDream_Production-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="NiceDream Production"></a>
+<a href="https://www.linkedin.com/in/azzam-bayanhaq"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 </div>
 
 ---
 
-### 🚀 What I'm building
+### 👨‍💻 About me
 
-- **[NetDQM](https://netdqm.vercel.app/)** — a network monitoring project with a public website and downloads.
-- **[Personal portfolio](https://nicedream.my.id)** — a bilingual portfolio built with Next.js, React, TypeScript, and Tailwind CSS.
-- **Hamm** — an offline-first desktop app for small teams to track income, expenses, budgets, and reports.
+I started developing software in 2026. I build practical web and desktop applications, explore new tools, and use AI to support my development workflow.
 
-### 🛠️ Tech I'm learning and using
+### 🚀 Featured projects
+
+| Project | What it does |
+| --- | --- |
+| [Dream Dashboard](https://github.com/azzambayanhaq/dream-dashboard) | Windows desktop dashboard for tasks, notes, finances, habits, goals, and focus sessions. Built with React, TypeScript, and Tauri. |
+| [NetDQM](https://netdqm.vercel.app/) | Network monitoring project. Explore the [public website source](https://github.com/azzambayanhaq/netdqm-website) and [releases](https://github.com/azzambayanhaq/netdqm-downloads/releases). |
+| [Portfolio](https://github.com/azzambayanhaq/portofolio) | Bilingual personal portfolio with light and dark themes, built with Next.js, React, and Tailwind CSS. [Live site](https://portofolio.nicedream.my.id) |
+| [Hamm](https://github.com/azzambayanhaq/website-usahakita) | Offline first finance app for small teams, with income, expenses, budgets, and monthly reports. Built with Electron. |
+
+### 🛠️ Tools I use
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js">
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black" alt="Tauri">
   <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-### 📌 Find me around the web
+### 🌐 Connect
 
-- 🌐 Portfolio: [nicedream.my.id](https://nicedream.my.id)
-- 💼 LinkedIn: [azzam-bayanhaq](https://www.linkedin.com/in/azzam-bayanhaq)
-- 📸 Instagram: [@azzam_bayanhaq](https://www.instagram.com/azzam_bayanhaq)
-- ▶️ YouTube: [@nice_dream](https://www.youtube.com/@nice_dream)
+[Portfolio](https://portofolio.nicedream.my.id) · [LinkedIn](https://www.linkedin.com/in/azzam-bayanhaq) · [Instagram](https://www.instagram.com/azzam_bayanhaq) · [YouTube](https://www.youtube.com/@nice_dream) · [Threads](https://www.threads.net/@azzam_bayanhaq)
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=azzambayanhaq&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="Azzam's GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azzambayanhaq&layout=compact&hide_border=true&theme=tokyonight" height="165" alt="Most used languages">
-</div>
-
-<div align="center">
-  <sub>Thanks for visiting — feel free to explore my repositories!</sub>
+  <sub>Thanks for visiting my GitHub profile!</sub>
 </div>
