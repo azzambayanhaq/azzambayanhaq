@@ -16,6 +16,10 @@
 
 I started developing software in 2026. I build practical web and desktop applications, explore new tools, and use AI to support my development workflow.
 
+I use a Windows 10 PC and an Ubuntu MATE PC, plus a Proxmox PC for testing.
+
+<img src="https://img.icons8.com/color/48/windows-10.png" alt="Windows 10 icon" width="20"> ![Windows 10](https://img.shields.io/badge/Windows%2010-0078D6?style=flat) ![Ubuntu MATE](https://img.shields.io/badge/Ubuntu%20MATE-84A454?style=flat&logo=ubuntumate&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
+
 ### 🚀 Featured projects
 
 | Project | What it does |
