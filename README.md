@@ -20,7 +20,7 @@ I started developing software in 2026. I build practical web and desktop applica
 
 | Project | What it does |
 | --- | --- |
-| [Dream Dashboard](https://github.com/azzambayanhaq/dream-dashboard) | Windows desktop dashboard for tasks, notes, finances, habits, goals, and focus sessions. Built with React, TypeScript, and Tauri. |
+| [Dream Dashboard](https://github.com/azzambayanhaq/dream-dashboard) | Windows desktop dashboard for tasks, notes, finances, habits, goals, and focus sessions. Built with React, TypeScript, and Tauri. [Website](https://dreamdashboard.nicedream.my.id) |
 | [NetDQM](https://netdqm.vercel.app/) | Network monitoring project. Explore the [public website source](https://github.com/azzambayanhaq/netdqm-website) and [releases](https://github.com/azzambayanhaq/netdqm-downloads/releases). |
 | [Portfolio](https://github.com/azzambayanhaq/portofolio) | Bilingual personal portfolio with light and dark themes, built with Next.js, React, and Tailwind CSS. [Live site](https://portofolio.nicedream.my.id) |
 | [Hamm](https://github.com/azzambayanhaq/website-usahakita) | Offline first finance app for small teams, with income, expenses, budgets, and monthly reports. Built with Electron. |
