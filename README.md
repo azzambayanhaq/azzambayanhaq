@@ -42,7 +42,7 @@ I started developing software in 2026. I build practical web and desktop applica
 
 ### 🌐 Connect
 
-[Portfolio](https://portofolio.nicedream.my.id) · [LinkedIn](https://www.linkedin.com/in/azzam-bayanhaq) · [Instagram](https://www.instagram.com/azzam_bayanhaq) · [YouTube](https://www.youtube.com/@nice_dream) · [Threads](https://www.threads.net/@azzam_bayanhaq)
+[<img src="https://img.icons8.com/fluency/48/domain.png" alt="Portfolio" width="28" height="28">](https://portofolio.nicedream.my.id) · [<img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="28" height="28">](https://www.linkedin.com/in/azzam-bayanhaq) · [<img src="https://img.icons8.com/color/48/instagram-new.png" alt="Instagram" width="28" height="28">](https://www.instagram.com/azzam_bayanhaq) · [<img src="https://img.icons8.com/color/48/youtube-play.png" alt="YouTube" width="28" height="28">](https://www.youtube.com/@nice_dream) · [<img src="https://cdn.simpleicons.org/threads/8B949E" alt="Threads" width="28" height="28">](https://www.threads.net/@azzam_bayanhaq)
 
 <div align="center">
   <sub>Thanks for visiting my GitHub profile!</sub>
