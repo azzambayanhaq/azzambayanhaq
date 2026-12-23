@@ -58,8 +58,9 @@ I started developing software in 2026. I build practical web and desktop applica
 ### 🤖 AI I use
 
 <p>
-  <img src="https://img.shields.io/badge/Codex-412991?style=flat-square&logo=openai&logoColor=white" alt="Codex">
+  <img src="https://img.shields.io/badge/ChatGPT%20Codex-412991?style=flat-square&logo=openai&logoColor=white" alt="ChatGPT Codex">
   <img src="https://img.shields.io/badge/OpenCode-333333?style=flat-square&logo=opencode&logoColor=white" alt="OpenCode">
+  <img src="https://img.shields.io/badge/Skydive-1D9BF0?style=flat-square&logo=openai&logoColor=white" alt="Skydive">
 </p>
 
 ### 🌐 Connect
